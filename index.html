@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthMate</title>
+
+    <meta name="theme-color" content="#4facfe">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assests/app-icon.png">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>💧 HealthMate</h1>
+
+        <!-- Daily Goal -->
+        <div class="card">
+            <h2>🎯 Daily Goal</h2>
+
+            <input
+                type="number"
+                id="dailyGoal"
+                placeholder="Enter goal in ml">
+
+            <button onclick="saveGoal()">
+                Save Goal
+            </button>
+
+            <p id="goalDisplay"></p>
+        </div>
+
+        <!-- Water Intake -->
+        <div class="card">
+
+            <h2>💧 Water Intake</h2>
+
+            <p id="waterAmount">0 ml</p>
+
+            <button onclick="addWater(250)">+250 ml</button>
+            <button onclick="addWater(500)">+500 ml</button>
+            <button onclick="addWater(1000)">+1 L</button>
+
+            <div class="progress-container">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <p id="progressText">0% Completed</p>
+
+        </div>
+
+        <!-- BMI Calculator -->
+        <div class="card">
+
+            <h2>⚖️ BMI Calculator</h2>
+
+            <input
+                type="number"
+                id="height"
+                placeholder="Height (cm)">
+
+            <input
+                type="number"
+                id="weight"
+                placeholder="Weight (kg)">
+
+            <button onclick="calculateBMI()">
+                Calculate BMI
+            </button>
+
+            <p id="bmiResult"></p>
+
+        </div>
+
+        <!-- Water History -->
+        <div class="card">
+            <h2>📅 Water History</h2>
+            <ul id="historyList"></ul>
+        </div>
+
+        <!-- Reset
+        <div class="card">
+            <button onclick="resetData()">
+                Reset Data
+            </button>
+        </div> -->
+
+        <!-- Streak -->
+        <div class="card">
+            <h2>🔥 Streak</h2>
+            <p id="streakCount">0 Days</p>
+        </div>
+
+    </div>
+
+    <!-- <script src="app.js"></script> -->
+
+</body>
+
+</html>
